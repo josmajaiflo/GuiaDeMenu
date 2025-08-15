@@ -2,3 +2,8 @@
 
 ## Descripción
 El menú vegetariano ofrece opciones sin carne, ricas en vegetales, legumbres y cereales.
+
+## Platos Principales
+- Hamburguesa de lentejas
+- Ensalada de quinoa
+- Pasta con verduras
