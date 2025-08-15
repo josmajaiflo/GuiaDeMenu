@@ -12,3 +12,7 @@ La cocina india es conocida por su uso abundante de especias y sabores intensos.
 - Lassi
 - Té chai
 - Agua de coco
+
+## Consejos
+- Usar mezcla de especias frescas
+-  pan naan
