@@ -7,3 +7,8 @@ El menú de carnes incluye cortes y preparaciones variadas para una degustacion 
 - Bife de chorizo
 - Costillas BBQ
 - Estofado de res
+
+## Bebidas Recomendadas
+- Vino
+- Cerveza
+- Agua mineral
