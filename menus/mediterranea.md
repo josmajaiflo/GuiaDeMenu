@@ -12,3 +12,7 @@ La cocina mediterránea destaca por el uso de aceite de oliva, vegetales frescos
 - Vino blanco
 - Agua con limón
 - Sangría
+
+## Consejos
+- Usar hierbas aromáticas frescas
+- Evitar el exceso de sal
