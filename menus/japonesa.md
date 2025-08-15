@@ -12,3 +12,7 @@ La cocina japonesa se caracteriza por su frescura, presentación delicada y uso 
 - Té verde
 - Sake
 - Agua mineral
+
+## Consejos
+- Servir con salsa de soya y wasabi
+- Usar pescado fresco de alta calidad
