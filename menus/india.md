@@ -7,3 +7,8 @@ La cocina india es conocida por su uso abundante de especias y sabores intensos.
 - Pollo Tikka 
 - Curry de lentejas
 - Biryani
+
+## Bebidas Recomendadas
+- Lassi
+- Té chai
+- Agua de coco
