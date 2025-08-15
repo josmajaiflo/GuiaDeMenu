@@ -7,3 +7,8 @@ La cocina francesa es sinónimo de elegancia, técnicas refinadas y salsas sofis
 - Coq au vin
 - Ratatouille
 - Quiche Lorraine
+
+## Bebidas Recomendadas
+- Vino tinto francés
+- Champagne
+- Café
