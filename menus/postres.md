@@ -12,3 +12,7 @@ El menú de postres ofrece dulces y delicias para cerrar cualquier comida con br
 - Café
 - Chocolate caliente
 - Té de frutos rojos
+
+## Consejos
+- Servir a temperatura adecuada
+- Decorar con frutas frescas
