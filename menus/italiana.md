@@ -12,3 +12,7 @@ La cocina italiana es famosa...
 - Vino
 - Agua
 - Limonada
+
+## Consejos
+- Usar ingredientes frescos
+- Acompañar con pan artesanal
