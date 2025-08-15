@@ -2,3 +2,8 @@
 
 ## Descripción
 La cocina francesa es sinónimo de elegancia, técnicas refinadas y salsas sofisticadas.
+
+## Platos Principales
+- Coq au vin
+- Ratatouille
+- Quiche Lorraine
