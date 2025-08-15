@@ -12,3 +12,7 @@ La cocina francesa es sinónimo de elegancia, técnicas refinadas y salsas sofis
 - Vino tinto francés
 - Champagne
 - Café
+
+## Consejos
+- Usar mantequilla de calidad
+- Presentar los platos con estética cuidada
