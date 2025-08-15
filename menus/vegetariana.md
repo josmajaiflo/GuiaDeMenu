@@ -12,3 +12,7 @@ El menú vegetariano ofrece opciones sin carne, ricas en vegetales, legumbres y 
 - Jugo natural
 - Batido verde
 - Agua con menta
+
+## Consejos
+- Usar proteínas vegetales
+- Combinar colores y texturas
