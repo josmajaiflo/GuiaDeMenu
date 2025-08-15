@@ -7,3 +7,8 @@ La cocina japonesa se caracteriza por su frescura, presentación delicada y uso 
 - Sushi
 - Ramen
 - Tempura
+
+## Bebidas Recomendadas
+- Té verde
+- Sake
+- Agua mineral
