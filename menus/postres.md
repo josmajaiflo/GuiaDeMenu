@@ -2,3 +2,8 @@
 
 ## Descripción
 El menú de postres ofrece dulces y delicias para cerrar cualquier comida con broche de oro.
+
+## Platos Principales
+- Tarta de queso
+- Brownie
+- Helado artesanal
