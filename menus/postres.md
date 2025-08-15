@@ -7,3 +7,8 @@ El menú de postres ofrece dulces y delicias para cerrar cualquier comida con br
 - Tarta de queso
 - Brownie
 - Helado artesanal
+
+## Bebidas Recomendadas
+- Café
+- Chocolate caliente
+- Té de frutos rojos
