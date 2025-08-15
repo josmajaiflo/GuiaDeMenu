@@ -7,3 +7,8 @@ La cocina italiana es famosa...
 - Pizza
 - Pasta
 - Risotto
+
+## Bebidas Recomendadas
+- Vino
+- Agua
+- Limonada
