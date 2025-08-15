@@ -7,3 +7,8 @@ La cocina china es variada, equilibrando sabores dulces, salados, agrios y pican
 - Arroz frito
 - Pollo agridulce
 - Dim sum
+
+## Bebidas Recomendadas
+- Té de jazmín
+- Cerveza china
+- Agua tibia
