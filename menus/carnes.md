@@ -12,3 +12,7 @@ El menú de carnes incluye cortes y preparaciones variadas para una degustacion 
 - Vino
 - Cerveza
 - Agua mineral
+
+## Consejos
+- Dejar reposar la carne antes de servir
+- Seleccionar cortes de calidad
