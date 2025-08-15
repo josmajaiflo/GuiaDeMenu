@@ -7,3 +7,8 @@ El menú vegetariano ofrece opciones sin carne, ricas en vegetales, legumbres y 
 - Hamburguesa de lentejas
 - Ensalada de quinoa
 - Pasta con verduras
+
+## Bebidas Recomendadas
+- Jugo natural
+- Batido verde
+- Agua con menta
